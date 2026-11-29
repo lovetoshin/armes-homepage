@@ -17,7 +17,7 @@ export const metadata: Metadata = {
 
 export default function UridipyoungyuPrivacyPage() {
   return (
-    <LegalLayout title="우리집 영유 개인정보 처리방침" subtitle={LEGAL_DATE_LABEL} updatedAt="2026년 11월 19일">
+    <LegalLayout title="우리집 영유 개인정보 처리방침" subtitle={LEGAL_DATE_LABEL} updatedAt="2026년 11월 29일">
       <PolicyView intro={PRIVACY_INTRO} sections={PRIVACY_SECTIONS} />
     </LegalLayout>
   );

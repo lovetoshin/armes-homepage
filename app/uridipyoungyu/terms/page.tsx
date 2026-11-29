@@ -17,7 +17,7 @@ export const metadata: Metadata = {
 
 export default function UridipyoungyuTermsPage() {
   return (
-    <LegalLayout title="우리집 영유 이용약관" subtitle={LEGAL_DATE_LABEL} updatedAt="2026년 11월 19일">
+    <LegalLayout title="우리집 영유 이용약관" subtitle={LEGAL_DATE_LABEL} updatedAt="2026년 11월 29일">
       <PolicyView intro={TERMS_INTRO} sections={TERMS_SECTIONS} />
     </LegalLayout>
   );
