@@ -20,7 +20,7 @@ const link = "text-[#3182F6] whitespace-nowrap";
 
 export default function MovieEditPrivacyPage() {
   return (
-    <LegalLayout title="무비에디트 개인정보처리방침" subtitle={PRIVACY_DATE_LABEL} updatedAt="2026년 11월 1일">
+    <LegalLayout title="무비에디트 개인정보처리방침" subtitle={PRIVACY_DATE_LABEL} updatedAt="2026년 12월 1일">
       <PolicyView intro={PRIVACY_INTRO} sections={PRIVACY_SECTIONS} />
 
       {/* 영어 요약 — Snap Camera Kit 심사자용 */}
