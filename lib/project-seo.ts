@@ -88,6 +88,13 @@ export const projectSeo: Record<string, ProjectSeo> = {
     operatingSystem: "Android, iOS, Windows",
     og: "/projects/kmemo-1.webp",
   },
+  norinori: {
+    title: "노리노리 — 서로 다른 게임으로 겨루는 캐주얼 대전 게임",
+    keywords: ["캐주얼 게임", "대전 게임", "보드게임 앱", "오목 게임", "블록 퍼즐 게임", "친구와 게임", "노리노리"],
+    appCategory: "GameApplication",
+    operatingSystem: "Android",
+    og: "/projects/norinori-1.webp",
+  },
   hoosamgukji: {
     title: "후삼국지 — 후삼국 시대 전략 시뮬레이션 게임",
     keywords: ["후삼국 게임", "한국사 전략게임", "후삼국지 게임", "전략 시뮬레이션", "후삼국 시대"],

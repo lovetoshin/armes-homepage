@@ -189,6 +189,16 @@ export const projects: Project[] = [
     thumbnail: "/projects/worldlingo-s1.webp",
   },
   {
+    key: "norinori",
+    name: "노리노리",
+    tagline: "서로 다른 게임으로 겨루는 캐주얼 대전 게임",
+    audience: "친구·가족과 가볍게 한 판 겨루고 싶은 사람",
+    status: "dev", // 사내 시험판 · 스토어 출시 전(노리노리 세션 2026-12-11)
+    tech: ["Automation"],
+    icon: "🎮",
+    thumbnail: "/projects/norinori-1.webp",
+  },
+  {
     key: "hoosamgukji",
     name: "후삼국지",
     tagline: "대한민국 후삼국 시대를 배경으로 한 전략 시뮬레이션 게임",

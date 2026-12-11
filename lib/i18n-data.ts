@@ -87,6 +87,9 @@ export const PROJECT_TAGLINE: Record<string, Record<Locale, string>> = {
   kmemo: {
     ko: "폰 위젯과 PC 바탕화면을 잇는 메모 앱",
   },
+  norinori: {
+    ko: "서로 다른 게임으로 겨루는 캐주얼 대전 게임",
+  },
   hoosamgukji: {
     ko: "대한민국 후삼국 시대를 배경으로 한 전략 시뮬레이션 게임",
     
