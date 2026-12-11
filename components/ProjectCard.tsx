@@ -29,6 +29,8 @@ export default function ProjectCard({
       : null;
   const name = projectName(project.key, locale, project.name);
   const tagline = projectTagline(project.key, locale, project.tagline);
+  // 사진(앱 화면·초상화)을 눌러도 상세 페이지로 들어간다 (형님 지시 2026-12-11)
+  const href = localize(`/projects/${project.key}`, locale);
 
   const statusBadge = (
     <span
@@ -58,9 +60,9 @@ export default function ProjectCard({
         ))}
       </div>
 
-      {/* 오직 이 "자세히 보기"만 눌러야 상세 페이지로 이동(사진/카드 터치로는 이동 안 함) */}
+      {/* 「자세히 보기」와 사진을 누르면 상세 페이지로 이동 */}
       <Link
-        href={localize(`/projects/${project.key}`, locale)}
+        href={href}
         className="group/cta pt-5 inline-flex items-center gap-1.5 text-[#3182F6] font-bold text-sm w-fit"
       >
         {getUI(locale).common.readMore}
@@ -77,7 +79,7 @@ export default function ProjectCard({
   if (portraits) {
     return (
       <div className={`${cardBase} flex flex-col`}>
-        <div className="relative flex-1 bg-[#F2F4F6] flex items-center justify-center px-5 sm:px-6 pt-14 pb-6">
+        <Link href={href} aria-label={name} className="relative flex-1 bg-[#F2F4F6] flex items-center justify-center px-5 sm:px-6 pt-14 pb-6">
           <span className="absolute top-4 right-4 shadow-[0_1px_6px_rgba(0,0,0,0.12)] rounded-full">
             {statusBadge}
           </span>
@@ -92,17 +94,17 @@ export default function ProjectCard({
               </figure>
             ))}
           </div>
-        </div>
+        </Link>
         {intro}
       </div>
     );
   }
 
   // ② 앱 카드 — 세로 2줄: 왼쪽 기둥 = 앱 화면, 오른쪽 기둥 = 소개 (비율 1:1, 형님 확정 2026-09-30)
-  // 카드 자체는 클릭 영역이 아니다 — 사진/본문 터치로는 이동하지 않고, 안쪽 "자세히 보기"로만 이동
+  // 왼쪽 사진 기둥을 누르면 상세 페이지로 이동(형님 지시 2026-12-11) · 오른쪽은 「자세히 보기」
   return (
     <div className={`${cardBase} flex flex-row md:min-h-[460px]`}>
-      <div className="relative basis-1/2 shrink-0 min-w-0 bg-[#F2F4F6] flex items-center justify-center px-3 sm:px-5 pt-12 pb-5 sm:pb-7">
+      <Link href={href} aria-label={name} className="relative basis-1/2 shrink-0 min-w-0 bg-[#F2F4F6] flex items-center justify-center px-3 sm:px-5 pt-12 pb-5 sm:pb-7">
         <span className="absolute top-4 left-4 shadow-[0_1px_6px_rgba(0,0,0,0.12)] rounded-full">
           {statusBadge}
         </span>
@@ -120,7 +122,7 @@ export default function ProjectCard({
             {project.icon}
           </div>
         )}
-      </div>
+      </Link>
       {intro}
     </div>
   );

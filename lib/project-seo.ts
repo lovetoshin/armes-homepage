@@ -81,11 +81,12 @@ export const projectSeo: Record<string, ProjectSeo> = {
     operatingSystem: "Android",
     og: "/projects/uridipyoungyu-1.webp",
   },
-  "hwangso-stock": {
-    title: "황소주식 — 모의투자 연습 앱(개발중)",
-    keywords: ["모의투자 앱", "주식 연습", "정치 테마주", "주식 공부", "황소주식"],
-    appCategory: "FinanceApplication",
-    operatingSystem: "Android",
+  kmemo: {
+    title: "K메모 — 폰 위젯·PC 바탕화면 메모 동기화 앱",
+    keywords: ["메모 앱", "메모 위젯", "PC 바탕화면 메모", "포스트잇 메모", "폰 PC 메모 동기화", "K메모"],
+    appCategory: "ProductivityApplication",
+    operatingSystem: "Android, iOS, Windows",
+    og: "/projects/kmemo-1.webp",
   },
   hoosamgukji: {
     title: "후삼국지 — 후삼국 시대 전략 시뮬레이션 게임",

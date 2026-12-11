@@ -21,13 +21,13 @@ export default function ProjectsSection({ locale = "ko" }: { locale?: Locale }) 
   // 모바일은 한 줄 2개(형님 확정 2026-07-22) — 통째 축소(scale) 방식은 글씨가 너무 작아져 폐기.
   const byKey = (k: string) => projects.find((p) => p.key === k)!;
   // ★한 줄에 카드 2개 × 3줄 (형님 확정 2026-09-30) — 휴대폰 폭에서는 한 줄에 1개.
-  //   운영중(리워드톡·컷잇·코코핑·여행모아·아버지) → 배포대기중(월드링고·무비에디트) → 개발중(하이스카이·우리집 영유·황소주식·후삼국지)
   //   (2026-11-19 아버지·무비에디트·하이스카이·우리집 영유·황소주식 추가 = 11개)
+  //   (2026-12-11 형님 지시: 황소주식 빼고 그 자리에 K메모 · 후삼국지 왼쪽 옆에 노리노리 = 12개)
   const order = [
     "rewardtalk", "cutit", "cocoping", "travelmoa", "father",
     "worldlingo", "movieedit",
-    "highsky", "uridipyoungyu", "hwangso-stock", "hoosamgukji",
-  ];
+    "highsky", "uridipyoungyu", "kmemo", "norinori", "hoosamgukji",
+  ].filter((k) => projects.some((p) => p.key === k));
   let animIdx = 0;
   const Card = (k: string) => {
     const i = animIdx++;

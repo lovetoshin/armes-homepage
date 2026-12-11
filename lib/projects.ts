@@ -138,8 +138,9 @@ export const projects: Project[] = [
     name: "무비에디트",
     tagline: "폰 하나로 쇼츠·릴스·유튜브 영상을 쉽게 편집하는 영상 편집 앱",
     audience: "쇼츠·릴스·유튜브 영상을 폰으로 만드는 사람",
-    status: "pending", // 스토어 미출시 · 안드로이드 apk 시험 운영(무비에디트 세션 2026-11-19)
+    status: "live", // 운영중(형님 지시 2026-12-11) · 구글 플레이 공개
     tech: ["AI", "Automation"],
+    androidUrl: "https://play.google.com/store/apps/details?id=com.armes.movieedit",
     icon: "🎬",
     thumbnail: "/projects/movieedit-1.webp",
   },
@@ -148,8 +149,10 @@ export const projects: Project[] = [
     name: "하이스카이",
     tagline: "중·고등학생을 위한 AI 입시 비서 10명 — 전국 대학 입시 정보와 고교학점제 과목 준비를 한 앱에서",
     audience: "중·고등학생과 학부모",
-    status: "dev", // 스토어 미출시 · 시험판만(하이스카이 세션 2026-11-19)
+    status: "live", // 구글 플레이·앱스토어 공개(하이스카이 세션 2026-12-11 확인)
     tech: ["AI", "Automation"],
+    androidUrl: "https://play.google.com/store/apps/details?id=com.highsky.app",
+    iosUrl: "https://apps.apple.com/kr/app/id6840355288",
     icon: "🎓",
     thumbnail: "/projects/highsky-1.webp",
   },
@@ -158,19 +161,22 @@ export const projects: Project[] = [
     name: "우리집 영유",
     tagline: "만 5~7세 아이가 폰 하나로 집에서 영어유치원 하루를 그대로 다니는 앱",
     audience: "만 5~7세 아이와 부모님",
-    status: "dev", // 스토어 미출시 · 시험판만(영어유치원 세션 2026-11-19)
+    status: "live", // 구글 플레이·앱스토어 출시(영어유치원 세션 2026-12-11)
     tech: ["AI", "Automation"],
+    androidUrl: "https://play.google.com/store/apps/details?id=com.armes.homeenglish",
+    iosUrl: "https://apps.apple.com/kr/app/id6841304967",
     icon: "🎒",
     thumbnail: "/projects/uridipyoungyu-1.webp",
   },
   {
-    key: "hwangso-stock",
-    name: "황소주식",
-    tagline: "정치·정책 뉴스와 과거 주가 통계로 가상 돈 매매를 연습하는 모의투자 앱",
-    audience: "주식을 처음 배우는 사람",
-    status: "dev", // 일반 공개 전 · 주식 데이터 허락 전이라 화면·앱 주소 싣지 않음(형님 지시 2026-11-19)
-    tech: ["AI", "Automation"],
-    icon: "🐂",
+    key: "kmemo",
+    name: "K메모",
+    tagline: "폰 위젯과 PC 바탕화면을 잇는 메모 앱",
+    audience: "폰과 PC를 오가며 메모·할 일을 챙기는 사람",
+    status: "pending", // 스토어 심사 준비 중(케이메모 세션 2026-12-11) · 황소주식 자리
+    tech: ["Automation"],
+    icon: "📝",
+    thumbnail: "/projects/kmemo-1.webp",
   },
   {
     key: "worldlingo",

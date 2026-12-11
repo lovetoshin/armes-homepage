@@ -84,8 +84,8 @@ export const PROJECT_TAGLINE: Record<string, Record<Locale, string>> = {
   uridipyoungyu: {
     ko: "만 5~7세 아이가 폰 하나로 집에서 영어유치원 하루를 그대로 다니는 앱",
   },
-  "hwangso-stock": {
-    ko: "정치·정책 뉴스와 과거 주가 통계로 가상 돈 매매를 연습하는 모의투자 앱",
+  kmemo: {
+    ko: "폰 위젯과 PC 바탕화면을 잇는 메모 앱",
   },
   hoosamgukji: {
     ko: "대한민국 후삼국 시대를 배경으로 한 전략 시뮬레이션 게임",
