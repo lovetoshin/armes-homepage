@@ -2,6 +2,7 @@
 // 주소가 있는 스토어만 그린다(둘 다 없으면 아무것도 렌더 안 함).
 // 착지 페이지(페북 "더 알아보기"·유튜브 소개)에서 다운로드를 유도하는 핵심 CTA라
 // 페이지에서 가장 눈에 띄도록 표준 검정 배지 스타일 + 큼직한 크기로 노출한다.
+// 두 배지는 같은 폭(184px)으로 고정 — 짧은 App Store 배지가 작아 보이지 않게(K메모 세션 요청 2026-12-11).
 // 배지 안 텍스트가 모바일에서 세로로 쪼개지지 않도록 .store-badge-nowrap(전역 CSS) 적용.
 
 export default function StoreButtons({
@@ -23,7 +24,7 @@ export default function StoreButtons({
           target="_blank"
           rel="noopener noreferrer"
           aria-label={`${appName} 구글 플레이에서 다운로드`}
-          className="store-badge-nowrap group inline-flex items-center gap-3 px-5 py-3.5 rounded-2xl bg-[#191F28] text-white hover:bg-black transition-colors shadow-sm"
+          className="store-badge-nowrap group inline-flex items-center gap-3 w-[184px] px-5 py-3.5 rounded-2xl bg-[#191F28] text-white hover:bg-black transition-colors shadow-sm"
         >
           {/* 구글 플레이 공식 4색 삼각형 로고 */}
           <svg className="w-7 h-7 flex-shrink-0" viewBox="0 0 512 512" aria-hidden="true">
@@ -45,7 +46,7 @@ export default function StoreButtons({
           target="_blank"
           rel="noopener noreferrer"
           aria-label={`${appName} 앱스토어에서 다운로드`}
-          className="store-badge-nowrap group inline-flex items-center gap-3 px-5 py-3.5 rounded-2xl bg-[#191F28] text-white hover:bg-black transition-colors shadow-sm"
+          className="store-badge-nowrap group inline-flex items-center gap-3 w-[184px] px-5 py-3.5 rounded-2xl bg-[#191F28] text-white hover:bg-black transition-colors shadow-sm"
         >
           {/* 애플 공식 로고 */}
           <svg className="w-6 h-7 flex-shrink-0" viewBox="0 0 384 512" fill="currentColor" aria-hidden="true">

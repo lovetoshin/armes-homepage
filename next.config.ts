@@ -71,6 +71,13 @@ const nextConfig: NextConfig = {
         destination: "/projects/cutit",
         statusCode:  301,
       },
+      // K메모 PC 설치파일 고정 주소(2026-12-11 · K메모 세션) — 설치파일은 홈페이지(Vercel)에 넣지 않고 R2 에 둔다.
+      //   ★새 판이 나오면 아래 destination 한 줄만 바꾼다. 임시(302)라 브라우저가 옛 주소를 기억하지 않는다.
+      {
+        source:      "/kmemo/download",
+        destination: "https://pub-de97579de1d846259b6bb73205d3158f.r2.dev/KMemo-Setup-1.0.0.exe",
+        statusCode:  302,
+      },
       {
         source:      "/projects/rankingpangpang",
         destination: "/#projects",

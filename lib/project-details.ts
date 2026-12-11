@@ -263,7 +263,6 @@ export const projectDetails: Record<string, ProjectDetail> = {
       "폰과 PC를 오가며 할 일을 챙기는 직장인·학생",
       "PC 바탕화면에 포스트잇처럼 메모를 붙여 두는 분",
     ],
-    statusNote: "K메모는 현재 구글 플레이·앱스토어 출시를 준비하고 있습니다(안드로이드·아이폰·윈도우 PC).",
     gallery: [
       "/projects/kmemo-1.webp",
       "/projects/kmemo-2.webp",

@@ -173,7 +173,9 @@ export const projects: Project[] = [
     name: "K메모",
     tagline: "폰 위젯과 PC 바탕화면을 잇는 메모 앱",
     audience: "폰과 PC를 오가며 메모·할 일을 챙기는 사람",
-    status: "pending", // 스토어 심사 준비 중(케이메모 세션 2026-12-11) · 황소주식 자리
+    status: "live", // 구글 플레이 출시 2026-12-11 · 앱스토어 심사 대기(주소는 미리 넣음, 승인 나면 그대로 열림) · 황소주식 자리
+    androidUrl: "https://play.google.com/store/apps/details?id=com.kmemo.app",
+    iosUrl: "https://apps.apple.com/kr/app/id6845835958",
     tech: ["Automation"],
     icon: "📝",
     thumbnail: "/projects/kmemo-1.webp",

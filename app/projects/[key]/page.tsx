@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import Footer from "@/components/Footer";
 import StoreButtons from "@/components/StoreButtons";
+import { KmemoPcBanner, KmemoPcSteps } from "@/components/KmemoPcDownload";
 import { projects, STATUS_META } from "@/lib/projects";
 import { projectDetails } from "@/lib/project-details";
 import { projectSeo } from "@/lib/project-seo";
@@ -196,6 +197,9 @@ export default async function ProjectDetailPage({
             />
           )}
 
+          {/* K메모 PC 버전 다운로드 배너 — 스토어 버튼 바로 아래(K메모 세션 시안 2026-12-11) */}
+          {key === "kmemo" && <KmemoPcBanner />}
+
           {/* 운영중이면 앱(웹) 바로가기 버튼 — 스토어가 없을 때만 노출 */}
           {isLive && !hasStore && (
             <a
@@ -264,6 +268,9 @@ export default async function ProjectDetailPage({
             </div>
           )
         )}
+
+        {/* K메모 PC 설치 방법 3단계 — 화면 사진 바로 아래(시안대로) */}
+        {key === "kmemo" && <KmemoPcSteps />}
 
         {detail ? (
           <>
