@@ -64,7 +64,7 @@ export const projectSeo: Record<string, ProjectSeo> = {
     title: "무비에디트 — 자동 자막·AI 읽어주기 영상 편집 앱",
     keywords: ["영상 편집 앱", "쇼츠 편집", "릴스 편집", "자동 자막", "AI 목소리 자막", "무비에디트"],
     appCategory: "MultimediaApplication",
-    operatingSystem: "Android",
+    operatingSystem: "Android, iOS",
     og: "/projects/movieedit-1.webp",
   },
   highsky: {

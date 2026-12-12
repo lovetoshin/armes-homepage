@@ -138,9 +138,10 @@ export const projects: Project[] = [
     name: "무비에디트",
     tagline: "폰 하나로 쇼츠·릴스·유튜브 영상을 쉽게 편집하는 영상 편집 앱",
     audience: "쇼츠·릴스·유튜브 영상을 폰으로 만드는 사람",
-    status: "live", // 운영중(형님 지시 2026-12-11) · 구글 플레이 공개
+    status: "live", // 운영중(형님 지시 2026-12-11) · 구글 플레이·앱스토어 공개(무비에디트 세션 2026-12-12)
     tech: ["AI", "Automation"],
     androidUrl: "https://play.google.com/store/apps/details?id=com.armes.movieedit",
+    iosUrl: "https://apps.apple.com/kr/app/id6839053884",
     icon: "🎬",
     thumbnail: "/projects/movieedit-1.webp",
   },
