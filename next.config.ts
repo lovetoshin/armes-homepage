@@ -75,7 +75,7 @@ const nextConfig: NextConfig = {
       //   ★새 판이 나오면 아래 destination 한 줄만 바꾼다. 임시(302)라 브라우저가 옛 주소를 기억하지 않는다.
       {
         source:      "/kmemo/download",
-        destination: "https://pub-de97579de1d846259b6bb73205d3158f.r2.dev/KMemo-Setup-1.0.0.exe",
+        destination: "https://pub-de97579de1d846259b6bb73205d3158f.r2.dev/KMemo-Setup-1.0.1.exe",
         statusCode:  302,
       },
       {

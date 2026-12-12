@@ -9,7 +9,7 @@ import { useEffect, useState } from "react";
 
 const PAGE_URL = "https://www.armes.co.kr/projects/kmemo";
 const DOWNLOAD_PATH = "/kmemo/download";
-const FILE_NAME = "KMemo-Setup-1.0.0.exe";
+const FILE_NAME = "KMemo-Setup-1.0.1.exe";
 
 function useIsPhone() {
   const [phone, setPhone] = useState(false);
@@ -90,7 +90,7 @@ export function KmemoPcBanner() {
               >
                 ⬇ PC 버전 무료 다운로드
               </a>
-              <span className="text-[13px] text-white/60 whitespace-nowrap">Windows 10·11 · 설치파일 1.5MB · v1.0.0</span>
+              <span className="text-[13px] text-white/60 whitespace-nowrap">Windows 10·11 · 설치파일 1.5MB · v1.0.1</span>
             </>
           )}
         </div>
