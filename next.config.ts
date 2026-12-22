@@ -42,6 +42,12 @@ const nextConfig: NextConfig = {
     ];
   },
 
+  // ── 아리아 인스타(dear.myframe) 백과사전 ── /aria → public/aria/index.html (2026-12-23 형님 지시 · 아리아 인스타 세션)
+  //   원본은 3090 D:\APP\insta\_tmp\링크페이지_261223\만들기2.mjs 에서 만든다. 여기서 직접 고치지 않는다.
+  async rewrites() {
+    return [{ source: "/aria", destination: "/aria/index.html" }];
+  },
+
   // ── 리다이렉트 ──
   async redirects() {
     return [
