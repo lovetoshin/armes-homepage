@@ -11,7 +11,7 @@ export default function TermsPage() {
     <LegalLayout
       title="이용약관"
       subtitle="주식회사 아르메스가 제공하는 ARMES 플랫폼 서비스 이용에 관한 약관입니다. 서비스 이용 전 반드시 확인하시기 바랍니다."
-      updatedAt="2024년 12월 1일"
+      updatedAt="2026년 12월 23일"
     >
       <TermsContent />
     </LegalLayout>
@@ -32,11 +32,11 @@ function Section({ num, title, children }: { num: string; title: string; childre
   );
 }
 
-function Article({ num, title, children }: { num: number; title: string; children: React.ReactNode }) {
+function Article({ num, sub, title, children }: { num: number; sub?: number; title: string; children: React.ReactNode }) {
   return (
     <div className="mb-8">
       <h3 className="text-[15px] font-semibold text-[#191F28] mb-2.5">
-        제{num}조 ({title})
+        제{num}조{sub ? `의${sub}` : ""} ({title})
       </h3>
       <div className="space-y-2">{children}</div>
     </div>
@@ -155,6 +155,12 @@ function TermsContent() {
           </ul>
           <p className="mt-2">② 회사는 서비스를 일정 범위로 분할하여 각 범위별로 별도 이용 가능 시간을 정할 수 있습니다.</p>
           <p>③ 서비스는 연중무휴, 1일 24시간 제공함을 원칙으로 합니다. 단, 점검·보수 등의 이유로 중단될 수 있으며 사전 공지합니다.</p>
+        </Article>
+
+        <Article num={8} sub={2} title="생성형 AI 서비스의 고지 및 표시">
+          <p>① Seller AI는 생성형 인공지능(AI)을 기반으로 운영되는 서비스이며, 서비스에서 만들어지는 이미지와 글은 생성형 AI가 만들거나 편집한 결과물입니다.</p>
+          <p>② 회사는 「인공지능 발전과 신뢰 기반 조성 등에 관한 기본법」에 따라, 이용자가 내려받는 이미지 파일에 생성형 AI로 만들어졌음을 기계가 읽을 수 있는 방식으로 표시하고, 내려받을 때 그 사실을 화면으로 안내합니다.</p>
+          <p>③ 생성형 AI의 특성상 결과물은 실제 상품의 색상·형태·소재 등과 다를 수 있습니다.</p>
         </Article>
 
         <Article num={9} title="서비스 변경 및 중단">
@@ -282,9 +288,10 @@ function TermsContent() {
         </Article>
 
         <Article num={18} title="부칙">
-          <p>이 약관은 2024년 12월 1일부터 시행합니다.</p>
+          <p>① 이 약관은 2026년 12월 30일부터 시행합니다. (2026년 12월 23일 공지)</p>
+          <p>② 2024년 12월 1일부터 시행된 종전 약관은 이 약관의 시행일 전날까지 적용됩니다. 이번 개정은 제8조의2(생성형 AI 서비스의 고지 및 표시)를 새로 두는 것입니다.</p>
           <div className="mt-4 p-4 rounded-xl bg-[#F8FAFF] border border-[#E5E8EB]">
-            <p className="text-sm text-[#8B95A1]">시행일: 2024년 12월 1일</p>
+            <p className="text-sm text-[#8B95A1]">시행일: 2026년 12월 30일</p>
             <p className="text-sm text-[#8B95A1]">주식회사 아르메스 대표이사: 신지한</p>
           </div>
         </Article>
