@@ -1,17 +1,17 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import Link from "next/link";
 
 // 돈스네이크 허브 서비스 카드 목록 + 로그인 가드.
-//  · 로그인하지 않은 채 「구매하기」를 누르면 셀러AI 로그인 페이지로 넘기지 않고,
+//  · 로그인하지 않은 채 카드를 누르면 셀러AI 로그인 페이지로 넘기지 않고,
 //    이 허브에서 「로그인 후 이용하세요」 안내만 띄우고 상단 로그인 폼으로 올려보낸다.
-//  · 로그인돼 있으면 각 서비스 결제 페이지로 정상 이동한다.
+//  · 로그인돼 있으면 각 서비스 페이지로 정상 이동한다.
 const SELLERAI = "https://www.armes.co.kr/sellerai";
 
 export type Card = {
-  tag: string; name: string; lead: string; copy: string[]; price: string;
-  emoji: string; href: string; cta: string; primary?: boolean; soon?: boolean;
+  tag: string; name: string; lead: string; copy: string[]; price: ReactNode;
+  emoji: string; href: string; cta: string; free?: boolean; soon?: boolean;
 };
 
 export default function DonsnakeShelf({ cards }: { cards: Card[] }) {
@@ -25,7 +25,7 @@ export default function DonsnakeShelf({ cards }: { cards: Card[] }) {
       .catch(() => setLoggedIn(false));
   }, []);
 
-  // 미로그인 상태에서 유료 카드 「구매하기」를 누르면 셀러AI 로 보내지 않고 이 허브에서 로그인 유도.
+  // 미로그인 상태에서 카드를 누르면 셀러AI 로 보내지 않고 이 허브에서 로그인 유도.
   function guard(e: React.MouseEvent, c: Card) {
     if (c.soon) return;
     if (loggedIn === false) {
@@ -47,7 +47,7 @@ export default function DonsnakeShelf({ cards }: { cards: Card[] }) {
             <>
               <div className="emoji">{c.emoji}</div>
               <div className="body">
-                <span className={`tag ${c.soon ? "soon" : ""}`}>{c.tag}</span>
+                <span className={`tag ${c.soon ? "soon" : c.free ? "free" : ""}`}>{c.tag}</span>
                 <h3>{c.name}</h3>
                 <p className="lead">{c.lead}</p>
                 <div className="copy">{c.copy.map((t, i) => <p key={i}>{t}</p>)}</div>

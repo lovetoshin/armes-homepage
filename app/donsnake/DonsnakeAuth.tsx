@@ -31,7 +31,10 @@ export default function DonsnakeAuth({ variant = 'corner' }: { variant?: 'corner
   const myUrl = `${SELLERAI}/my`
   const adminUrl = `${SELLERAI}/admin`
   // 구글 로그인도 허브에서 바로 시작(다른 페이지로 안 보냄). 구글 OAuth 자체는 구글 사이트로 이동 후 허브로 복귀.
-  const googleUrl = `${SELLERAI}/api/auth/google?next=${encodeURIComponent(HUB)}`
+  //  프로그램에서 넘어온 주소(?free=…)면 로그인 뒤 그 주소 그대로 돌아와야 등록 화면이 뜬다(AppRegister).
+  const [back, setBack] = useState(HUB)
+  useEffect(() => { if (new URLSearchParams(window.location.search).has('free')) setBack(HUB + window.location.search) }, [])
+  const googleUrl = `${SELLERAI}/api/auth/google?next=${encodeURIComponent(back)}`
 
   // 허브에서 페이지 이동 없이 바로 로그인 — 셀러AI 로그인 API 호출(같은 도메인이라 세션 쿠키 공유).
   async function handleLogin(e: FormEvent) {
@@ -134,7 +137,7 @@ export default function DonsnakeAuth({ variant = 'corner' }: { variant?: 'corner
           .dsauth-hero .switch{background:none;border:0;color:#0066cc;font-size:13px;font-weight:600;cursor:pointer;padding:2px}
           .dsauth-hero .switch:hover{text-decoration:underline}
           .dsauth-hero .hi-wrap{display:inline-flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:center}
-          .dsauth-hero .hi{margin:0;font-size:15px;color:#1d1d1f;background:#f5f5f7;padding:10px 20px;border-radius:980px}
+          .dsauth-hero .hi{margin:0;font-size:15px;color:#1d1d1f;background:#f5f5f7;padding:10px 20px;border-radius:980px;text-wrap:balance}
           .dsauth-hero .hi b{font-weight:700}
           .dsauth-hero .mylic{font-size:14px;font-weight:700;color:#1d1d1f;text-decoration:none;padding:8px 18px;border-radius:980px;border:1px solid #1d1d1f;transition:all .2s}
           .dsauth-hero .mylic:hover{background:#1d1d1f;color:#fff}
