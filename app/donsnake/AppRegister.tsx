@@ -87,7 +87,7 @@ export default function AppRegister() {
         ) : (
           <>
             <h2 id="ds-reg-title">{target.name}를<br />이 컴퓨터에 등록합니다</h2>
-            <p><b>{email}</b> 계정의<br />무료 키가 프로그램에 자동으로 들어갑니다.</p>
+            <p><b>{email}</b> 계정의<br />이용권이 프로그램에 자동으로 들어갑니다.</p>
             <button className="go" onClick={() => register(target)} disabled={busy}>{busy ? '등록 중…' : '이 컴퓨터에 등록'}</button>
             {error && <p className="bad" role="alert">{error}</p>}
           </>

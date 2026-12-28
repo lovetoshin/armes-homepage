@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "블로그부스터 — AI로 썼는데 사람이 쓴 것처럼",
   description:
-    "네이버 블로그 자동 발행 프로그램. 주제만 고르면 글·사진·발행까지 알아서. 기계 티가 안 나게 흐트러뜨려 저품질 위험을 줄입니다. 기간 제한 없이 무료.",
+    "네이버 블로그 자동 발행 프로그램. 주제만 고르면 글·사진·발행까지 알아서. 기계 티가 안 나게 흐트러뜨려 저품질 위험을 줄입니다. 기간 제한 없는 이용권으로 모든 기능을 이용합니다.",
   alternates: { canonical: "/donsnake/blogbooster" },
 };
 
@@ -27,7 +27,7 @@ const STEPS = [
 const FAQ = [
   { q: "글 쓰는 비용이 따로 드나요?", a: "네. 글과 사진을 만드는 데 OpenAI(GPT) 사용료가 듭니다. 저희가 받는 돈이 아니라 고객님이 OpenAI에 직접 내시는 비용이고, 쓴 만큼만 나갑니다. 글 10편에 사진 45장 정도면 대략 5,000원 안팎입니다." },
   { q: "저품질에 정말 안 걸리나요?", a: "'절대 안 걸린다'고 장담드리지는 않습니다. 다만 기계로 찍은 티가 나는 부분(같은 마무리 문구·같은 길이·같은 시각 발행)을 사람처럼 흐트러뜨려 걸릴 위험을 크게 줄입니다." },
-  { q: "어떻게 쓰는 프로그램인가요?", a: "윈도우 컴퓨터에 설치하는 프로그램입니다. 로그인하시면 무료 키가 발급되고, 프로그램을 내려받아 그 키를 넣으면 바로 쓰실 수 있습니다." },
+  { q: "어떻게 쓰는 프로그램인가요?", a: "윈도우 컴퓨터에 설치하는 프로그램입니다. 로그인하시면 이용권이 발급되고, 프로그램을 내려받아 그 이용권을 넣으면 바로 쓰실 수 있습니다." },
 ];
 
 export default function BlogboosterIntro() {
@@ -36,7 +36,7 @@ export default function BlogboosterIntro() {
       <nav className="topbar">
         <div className="wrap">
           <a className="brand" href="/donsnake">돈스네이크</a>
-          <a className="buy-top" href={FREE}>무료</a>
+          <a className="buy-top" href={FREE}>이용권</a>
         </div>
       </nav>
 
@@ -46,10 +46,10 @@ export default function BlogboosterIntro() {
           <h1>AI로 썼는데<br /><span className="grad">사람이 쓴 것처럼</span> 나옵니다.</h1>
           <p className="lede">그래서 저품질에 걸릴 위험을 크게 줄입니다. 주제만 고르시면 글도, 사진도, 발행까지 알아서 합니다.</p>
           <div className="cta">
-            <a className="btn primary" href={FREE}>무료</a>
+            <a className="btn primary" href={FREE}>이용권</a>
             <a className="btn ghost" href="#why">저품질 대책 보기 ›</a>
           </div>
-          <div className="fine">기간 제한 없음 · 계정 하나에 키 1개, 컴퓨터 1대</div>
+          <div className="fine">기간 제한 없음 · 계정 하나에 이용권 1개, 컴퓨터 1대</div>
         </div>
       </section>
 
@@ -110,10 +110,10 @@ export default function BlogboosterIntro() {
 
       <section className="price">
         <div className="wrap">
-          <span className="eyebrow">가격</span>
-          <h2>무료입니다.</h2>
+          <span className="eyebrow">이용 안내</span>
+          <h2>기간 제한 없는 이용권</h2>
           <div className="alt">모든 기능을 기간 제한 없이 이용하실 수 있습니다.</div>
-          <a className="btn primary lg" href={FREE}>무료</a>
+          <a className="btn primary lg" href={FREE}>이용권</a>
           <div className="fine">AI 사용료는 AI 서비스에 직접 지불하십니다.</div>
         </div>
       </section>
@@ -133,7 +133,7 @@ export default function BlogboosterIntro() {
         <div className="wrap">
           <h2>블로그, 이제 알아서 굴러가게.</h2>
           <p>처음 한 번만 정해두시면 됩니다.</p>
-          <a className="btn white lg" href={FREE}>무료</a>
+          <a className="btn white lg" href={FREE}>이용권</a>
         </div>
       </section>
 

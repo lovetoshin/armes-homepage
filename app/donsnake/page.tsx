@@ -19,15 +19,15 @@ const CARDS: Card[] = [
   { tag: "유료", name: "셀러AI", lead: "쿠팡풀자동화·상세페이지 자동화", emoji: "🛍️",
     copy: ["1688 상품 수집부터 상세페이지 제작,", "쿠팡 등록, 1688 발주까지 셀러AI 하나로 이어집니다."],
     price: <>월 29,000원~<em> · </em><span>쿠팡 등록은 프로맥스 99,000원</span></>, href: SELLERAI, cta: "구매하기" },
-  { tag: "무료", free: true, name: "블로그부스터", lead: "검색 잡는 블로그 글, 자동 발행", emoji: "✍️",
+  { tag: "이용권", free: true, name: "블로그부스터", lead: "검색 잡는 블로그 글, 자동 발행", emoji: "✍️",
     copy: ["주제만 정하면 글과 사진을 만들어 네이버에 올려 드립니다."],
-    price: "기간 제한 없음", href: BOOSTER("blogbooster"), cta: "무료" },
-  { tag: "무료", free: true, name: "인별부스터", lead: "인스타 게시물, 자동 제작·예약", emoji: "📷",
+    price: "기간 제한 없음", href: BOOSTER("blogbooster"), cta: "이용권" },
+  { tag: "이용권", free: true, name: "인별부스터", lead: "인스타 게시물, 자동 제작·예약", emoji: "📷",
     copy: ["내 상품과 가게를 매일 노출할 카드 뉴스를 만들어 드립니다."],
-    price: "기간 제한 없음", href: BOOSTER("instabooster"), cta: "무료" },
-  { tag: "무료", free: true, name: "쇼츠릴스부스터", lead: "상품 사진으로 만드는 쇼츠", emoji: "🎬",
+    price: "기간 제한 없음", href: BOOSTER("instabooster"), cta: "이용권" },
+  { tag: "이용권", free: true, name: "쇼츠릴스부스터", lead: "상품 사진으로 만드는 쇼츠", emoji: "🎬",
     copy: ["대사부터 목소리, 자막까지 넣은 세로 영상을 만들어 드립니다."],
-    price: "기간 제한 없음", href: BOOSTER("shortsbooster"), cta: "무료" },
+    price: "기간 제한 없음", href: BOOSTER("shortsbooster"), cta: "이용권" },
 ];
 
 export default function DonsnakePage() {
